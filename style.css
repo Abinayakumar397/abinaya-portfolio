@@ -1212,3 +1212,20 @@ footer p {
     }
 
 }
+
+
+.contact-links a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.contact-links a strong {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact-links a:hover {
+    transform: translateX(5px);
+    transition: 0.3s ease;
+}
